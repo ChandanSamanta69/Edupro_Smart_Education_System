@@ -1,0 +1,61 @@
+CourseID,CourseName,CourseCategory,CourseLevel,CourseRating,CoursePrice,CourseDuration,CourseType
+CR200,Course_0,Marketing,Intermediate,3.03,4561,50,Paid
+CR201,Course_1,Programming,Intermediate,2.92,565,45,Paid
+CR202,Course_2,Marketing,Beginner,3.11,2464,4,Paid
+CR203,Course_3,Business,Advanced,3.56,0,27,Free
+CR204,Course_4,Cloud Computing,Intermediate,3.78,3676,29,Paid
+CR205,Course_5,Cloud Computing,Beginner,3.63,4353,29,Paid
+CR206,Course_6,Marketing,Advanced,3.18,2367,55,Paid
+CR207,Course_7,Programming,Advanced,4.1,2174,10,Paid
+CR208,Course_8,Cloud Computing,Beginner,4.01,3690,19,Paid
+CR209,Course_9,Programming,Advanced,3.51,1190,12,Paid
+CR210,Course_10,Cybersecurity,Beginner,3.24,0,16,Free
+CR211,Course_11,Programming,Advanced,3.9,3202,54,Paid
+CR212,Course_12,Programming,Intermediate,3.7,3507,56,Paid
+CR213,Course_13,Data Science,Intermediate,2.8,1037,4,Paid
+CR214,Course_14,Business,Beginner,3.56,0,38,Free
+CR215,Course_15,Data Science,Advanced,3.74,0,15,Free
+CR216,Course_16,Digital Marketing,Beginner,3.11,0,13,Free
+CR217,Course_17,Business,Beginner,3.7,4811,18,Paid
+CR218,Course_18,Cybersecurity,Beginner,2.8,843,13,Paid
+CR219,Course_19,Design,Intermediate,4.33,4978,30,Paid
+CR220,Course_20,Marketing,Beginner,4.29,2522,59,Paid
+CR221,Course_21,Design,Advanced,3.46,3973,36,Paid
+CR222,Course_22,Data Science,Intermediate,3.8,2409,43,Paid
+CR223,Course_23,Marketing,Beginner,2.27,0,30,Free
+CR224,Course_24,Data Science,Beginner,2.96,3966,2,Paid
+CR225,Course_25,Cybersecurity,Beginner,3.44,3593,6,Paid
+CR226,Course_26,Business,Intermediate,3.01,0,17,Free
+CR227,Course_27,Business,Advanced,3.99,3673,16,Paid
+CR228,Course_28,Programming,Beginner,4.7,3887,50,Paid
+CR229,Course_29,Cloud Computing,Advanced,2.95,0,50,Free
+CR230,Course_30,Cybersecurity,Beginner,3.14,4664,51,Paid
+CR231,Course_31,Design,Advanced,3.73,3382,38,Paid
+CR232,Course_32,Data Science,Advanced,4.49,2000,34,Paid
+CR233,Course_33,Design,Intermediate,2.93,547,39,Paid
+CR234,Course_34,Marketing,Intermediate,3.74,3536,25,Paid
+CR235,Course_35,Business,Advanced,4.6,1439,40,Paid
+CR236,Course_36,Digital Marketing,Beginner,2.69,3903,48,Paid
+CR237,Course_37,Marketing,Beginner,2.9,2861,46,Paid
+CR238,Course_38,Cloud Computing,Beginner,3.37,2599,37,Paid
+CR239,Course_39,Business,Intermediate,3.31,1235,5,Paid
+CR240,Course_40,Design,Intermediate,4.05,3700,44,Paid
+CR241,Course_41,Digital Marketing,Intermediate,3.73,1245,23,Paid
+CR242,Course_42,Programming,Advanced,2.62,2378,45,Paid
+CR243,Course_43,Cloud Computing,Beginner,3.88,4262,33,Paid
+CR244,Course_44,Business,Intermediate,3.28,4640,53,Paid
+CR245,Course_45,Marketing,Beginner,4.3,4950,21,Paid
+CR246,Course_46,Digital Marketing,Beginner,3.25,4810,56,Paid
+CR247,Course_47,Digital Marketing,Intermediate,3.25,3000,50,Paid
+CR248,Course_48,Design,Advanced,3.9,1401,21,Paid
+CR249,Course_49,Cybersecurity,Intermediate,4.02,4274,29,Paid
+CR250,Course_50,Digital Marketing,Beginner,3.85,4106,32,Paid
+CR251,Course_51,Marketing,Intermediate,2.67,0,46,Free
+CR252,Course_52,Cybersecurity,Beginner,3.9,0,41,Free
+CR253,Course_53,Digital Marketing,Advanced,3.03,1136,51,Paid
+CR254,Course_54,Digital Marketing,Intermediate,3.73,0,23,Free
+CR255,Course_55,Design,Beginner,2.82,0,31,Free
+CR256,Course_56,Marketing,Beginner,3.85,4292,26,Paid
+CR257,Course_57,Cloud Computing,Beginner,3.16,0,54,Free
+CR258,Course_58,Design,Advanced,2.89,1977,19,Paid
+CR259,Course_59,Programming,Intermediate,3.99,859,36,Paid

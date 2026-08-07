@@ -1,0 +1,61 @@
+TeacherID,TeacherName,Age,Gender,YearsOfExperience,Expertise,TeacherRating
+TC100,Teacher_0,27,Female,3,Cloud Computing,2.47
+TC101,Teacher_1,51,Female,16,Cloud Computing,3.43
+TC102,Teacher_2,47,Male,10,Data Science,2.35
+TC103,Teacher_3,39,Male,10,Cybersecurity,3.21
+TC104,Teacher_4,39,Male,8,Programming,2.59
+TC105,Teacher_5,54,Male,12,Web Development,3.22
+TC106,Teacher_6,27,Male,2,Cybersecurity,2.43
+TC107,Teacher_7,49,Male,11,Digital Marketing,3.25
+TC108,Teacher_8,31,Male,3,Programming,2.06
+TC109,Teacher_9,27,Female,1,Cybersecurity,1.99
+TC110,Teacher_10,42,Male,11,Business Analytics,4.33
+TC111,Teacher_11,59,Female,16,Cybersecurity,3.09
+TC112,Teacher_12,50,Female,10,Digital Marketing,2.79
+TC113,Teacher_13,51,Male,14,UI/UX Design,4.47
+TC114,Teacher_14,49,Female,11,Digital Marketing,4.71
+TC115,Teacher_15,52,Female,16,Digital Marketing,3.28
+TC116,Teacher_16,42,Male,10,Web Development,3.19
+TC117,Teacher_17,28,Male,5,UI/UX Design,3.13
+TC118,Teacher_18,54,Female,15,Digital Marketing,4.52
+TC119,Teacher_19,40,Male,9,Cybersecurity,2.81
+TC120,Teacher_20,42,Male,10,Programming,3.23
+TC121,Teacher_21,37,Male,3,Artificial Intelligence,3.14
+TC122,Teacher_22,30,Female,6,Data Science,3.22
+TC123,Teacher_23,57,Female,18,Digital Marketing,3.66
+TC124,Teacher_24,52,Female,15,Digital Marketing,3.64
+TC125,Teacher_25,47,Female,9,Digital Marketing,2.55
+TC126,Teacher_26,38,Male,7,Digital Marketing,3.02
+TC127,Teacher_27,53,Female,11,Web Development,3.24
+TC128,Teacher_28,43,Male,8,Digital Marketing,3.32
+TC129,Teacher_29,39,Male,9,Data Science,3.02
+TC130,Teacher_30,40,Female,11,Web Development,3.67
+TC131,Teacher_31,32,Male,4,Data Science,3.37
+TC132,Teacher_32,27,Female,2,Digital Marketing,2.73
+TC133,Teacher_33,43,Female,12,UI/UX Design,3.59
+TC134,Teacher_34,55,Female,15,Programming,3.62
+TC135,Teacher_35,26,Female,7,Programming,3.06
+TC136,Teacher_36,54,Female,17,Digital Marketing,3.54
+TC137,Teacher_37,53,Male,14,Digital Marketing,3.75
+TC138,Teacher_38,33,Male,7,Cloud Computing,3.01
+TC139,Teacher_39,46,Male,12,Cybersecurity,4.33
+TC140,Teacher_40,29,Male,5,Cybersecurity,3.66
+TC141,Teacher_41,51,Male,11,Data Science,3.48
+TC142,Teacher_42,49,Female,13,Web Development,3.13
+TC143,Teacher_43,36,Male,5,Business Analytics,2.47
+TC144,Teacher_44,26,Male,6,Cybersecurity,3.61
+TC145,Teacher_45,58,Male,15,Cloud Computing,3.8
+TC146,Teacher_46,40,Male,9,Digital Marketing,3.33
+TC147,Teacher_47,56,Female,16,Data Science,2.95
+TC148,Teacher_48,48,Female,10,Web Development,3.72
+TC149,Teacher_49,52,Female,13,Digital Marketing,3.74
+TC150,Teacher_50,51,Female,15,Digital Marketing,3.23
+TC151,Teacher_51,31,Male,7,Cybersecurity,2.77
+TC152,Teacher_52,37,Female,7,Business Analytics,3.18
+TC153,Teacher_53,40,Male,8,Web Development,3.21
+TC154,Teacher_54,41,Male,9,Cloud Computing,3.02
+TC155,Teacher_55,25,Male,5,UI/UX Design,2.98
+TC156,Teacher_56,43,Female,7,Data Science,3.0
+TC157,Teacher_57,29,Male,6,Programming,3.13
+TC158,Teacher_58,50,Male,10,Digital Marketing,3.93
+TC159,Teacher_59,48,Male,13,Digital Marketing,2.4

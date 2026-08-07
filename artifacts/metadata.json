@@ -1,0 +1,45 @@
+{
+  "features_numeric": [
+    "Age",
+    "YearsOfExperience"
+  ],
+  "features_categorical": [
+    "Gender",
+    "Expertise"
+  ],
+  "target": "TeacherRating",
+  "expertise_options": [
+    "Artificial Intelligence",
+    "Business Analytics",
+    "Cloud Computing",
+    "Cybersecurity",
+    "Data Science",
+    "Digital Marketing",
+    "Programming",
+    "UI/UX Design",
+    "Web Development"
+  ],
+  "gender_options": [
+    "Female",
+    "Male"
+  ],
+  "feature_defaults": {
+    "Age": 42.5,
+    "YearsOfExperience": 10.0
+  },
+  "feature_ranges": {
+    "Age": [
+      25,
+      59
+    ],
+    "YearsOfExperience": [
+      1,
+      23
+    ]
+  },
+  "rating_tiers": {
+    "low_max": 3.04,
+    "medium_max": 3.37
+  },
+  "best_model": "Ridge"
+}

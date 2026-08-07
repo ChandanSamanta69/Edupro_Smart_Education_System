@@ -1,0 +1,25 @@
+{
+  "results": {
+    "LinearRegression": {
+      "r2": 0.0476,
+      "mae": 0.3373,
+      "rmse": 0.4373
+    },
+    "Ridge": {
+      "r2": 0.1726,
+      "mae": 0.3159,
+      "rmse": 0.4075
+    },
+    "RandomForest": {
+      "r2": -0.0791,
+      "mae": 0.3677,
+      "rmse": 0.4654
+    },
+    "GradientBoosting": {
+      "r2": -0.9132,
+      "mae": 0.4913,
+      "rmse": 0.6197
+    }
+  },
+  "best_model": "Ridge"
+}
